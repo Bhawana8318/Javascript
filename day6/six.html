@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To Do List</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body style="background-color:black; color:white; font-family:Roboto, sans-serif; text-align:center;">
+
+  <!-- Heading with a different font -->
+  <h1 style="margin-top:20px; font-family:'Pacifico', cursive; color:#ff4d4d;">
+    TO DO LIST
+  </h1>
+
+  <form style="margin:20px 0;">
+    <input type="text" name="task" id="task" 
+           style="width:300px; height:30px; padding:5px; font-size:18px; font-family:fantasy;
+                  border:2px solid red; border-radius:4px;">
+    <button type="submit" 
+            style="height:40px; padding:0 15px; font-size:18px; 
+                   border:2px solid red; border-radius:4px; 
+                   background:#4CAF50; color:white; cursor:pointer;">
+      Add
+    </button>
+  </form>
+
+  <div id="AllTask"></div>
+
+  <script src="./six.js"></script>
+</body>
+</html>
